@@ -4,66 +4,6 @@
     "y": 2026,
     "m": 11,
     "d": 4,
-    "name": "The Builders Anointing 2 Days Conference",
-    "promoter": "Restorers Of The Breach Ministry",
-    "venue": "Orange Hill Scarborough Tobago",
-    "time": "6:00pm - 10:00am",
-    "cat": "other",
-    "price": "See ticket link",
-    "desc": "",
-    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/the-builders-anointing-conference-280859-MDHEeWYGmY.jpg",
-    "ticketUrl": "https://islandetickets.com/event/Builders-Anointing"
-  },
-  {
-    "id": 2,
-    "y": 2026,
-    "m": 11,
-    "d": 4,
-    "name": "Christmas in the City 2",
-    "promoter": "Gates Praise Worship International",
-    "venue": "Southern Academy for the Performing Arts (SAPA)",
-    "time": "6:00pm - 10:00pm",
-    "cat": "other",
-    "price": "See ticket link",
-    "desc": "",
-    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/christmas-in-the-city-2-281329-7khhLlhaXF.jpg",
-    "ticketUrl": "https://islandetickets.com/event/CITC2"
-  },
-  {
-    "id": 3,
-    "y": 2026,
-    "m": 11,
-    "d": 4,
-    "name": "Uncommon Reunion",
-    "promoter": "Uncommon Events",
-    "venue": "Skinner’s Park San Fernando",
-    "time": "6:30pm - 12:00am",
-    "cat": "other",
-    "price": "See ticket link",
-    "desc": "",
-    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/uncommon-reunion-281056-oFGrALBGCn.jpg",
-    "ticketUrl": "https://islandetickets.com/event/Uncommon"
-  },
-  {
-    "id": 4,
-    "y": 2026,
-    "m": 11,
-    "d": 4,
-    "name": "FRIDAY FETISH | 04 December 2026",
-    "promoter": "X Lounge",
-    "venue": "X Lounge, 35 Chacon Street, San Fernando",
-    "time": "8:00pm - 4:00am",
-    "cat": "other",
-    "price": "See ticket link",
-    "desc": "",
-    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/friday-fetish-04-december-2026-281405-mTg1rSBKVx.jpg",
-    "ticketUrl": "https://islandetickets.com/event/FF041226"
-  },
-  {
-    "id": 5,
-    "y": 2026,
-    "m": 11,
-    "d": 4,
     "name": "WE ARE THE GALLOWS + FIVE MILES TO MIDNIGHT LIVE",
     "promoter": "BASS YARD",
     "venue": "Big Black Box",
@@ -75,7 +15,22 @@
     "ticketUrl": "https://islandetickets.com/event/bassyardrock"
   },
   {
-    "id": 6,
+    "id": 2,
+    "y": 2026,
+    "m": 11,
+    "d": 4,
+    "name": "MistleToe",
+    "promoter": "Cloud9EventsTT",
+    "venue": "The Vybz Room Arima",
+    "time": "10:00pm - 5:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/mistletoe-280486-eIxU7sUl6A.jpg",
+    "ticketUrl": "https://islandetickets.com/event/cloud9xendlesseventsmistletoeNMN"
+  },
+  {
+    "id": 3,
     "y": 2026,
     "m": 11,
     "d": 4,
@@ -90,7 +45,7 @@
     "ticketUrl": "https://islandetickets.com/event/ECEPJJ"
   },
   {
-    "id": 7,
+    "id": 4,
     "y": 2026,
     "m": 11,
     "d": 4,
@@ -105,7 +60,7 @@
     "ticketUrl": "https://islandetickets.com/event/PGO"
   },
   {
-    "id": 8,
+    "id": 5,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -120,7 +75,7 @@
     "ticketUrl": "https://islandetickets.com/event/Rejouvertnate"
   },
   {
-    "id": 9,
+    "id": 6,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -135,7 +90,7 @@
     "ticketUrl": "https://islandetickets.com/event/Paint-By-The-Numbers-Ornaments-5"
   },
   {
-    "id": 10,
+    "id": 7,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -150,7 +105,7 @@
     "ticketUrl": "https://islandetickets.com/event/afterfivepaintandpurpose"
   },
   {
-    "id": 11,
+    "id": 8,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -165,7 +120,7 @@
     "ticketUrl": "https://islandetickets.com/event/Nauti-Night"
   },
   {
-    "id": 12,
+    "id": 9,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -180,7 +135,7 @@
     "ticketUrl": "https://islandetickets.com/event/MAS-events"
   },
   {
-    "id": 13,
+    "id": 10,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -195,7 +150,7 @@
     "ticketUrl": "https://islandetickets.com/event/parangandpanunderthesunset2026"
   },
   {
-    "id": 14,
+    "id": 11,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -210,7 +165,22 @@
     "ticketUrl": "https://islandetickets.com/event/Bourgeois"
   },
   {
-    "id": 15,
+    "id": 12,
+    "y": 2026,
+    "m": 11,
+    "d": 5,
+    "name": "East Wing - Pop Up (Valsayn)",
+    "promoter": "East Wing",
+    "venue": "Valsayn (Opposite UTT)",
+    "time": "6:00pm - 9:00pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/east-wing-pop-up-valsayn-281476-gfOyuPRoUH.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Wings"
+  },
+  {
+    "id": 13,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -225,7 +195,7 @@
     "ticketUrl": "https://islandetickets.com/event/TAF14"
   },
   {
-    "id": 16,
+    "id": 14,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -240,7 +210,7 @@
     "ticketUrl": "https://islandetickets.com/event/CheersIIThenandNow"
   },
   {
-    "id": 17,
+    "id": 15,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -255,7 +225,7 @@
     "ticketUrl": "https://islandetickets.com/event/BACCHANALIA2026"
   },
   {
-    "id": 18,
+    "id": 16,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -270,7 +240,7 @@
     "ticketUrl": "https://islandetickets.com/event/PT"
   },
   {
-    "id": 19,
+    "id": 17,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -285,7 +255,7 @@
     "ticketUrl": "https://islandetickets.com/event/atherlysafterdarkthecoronation"
   },
   {
-    "id": 20,
+    "id": 18,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -300,7 +270,7 @@
     "ticketUrl": "https://islandetickets.com/event/BKBProductions"
   },
   {
-    "id": 21,
+    "id": 19,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -315,7 +285,7 @@
     "ticketUrl": "https://islandetickets.com/event/SS051226"
   },
   {
-    "id": 22,
+    "id": 20,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -330,7 +300,7 @@
     "ticketUrl": "https://islandetickets.com/event/Toxic-love"
   },
   {
-    "id": 23,
+    "id": 21,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -345,7 +315,7 @@
     "ticketUrl": "https://islandetickets.com/event/Elite-Nights-Seduction"
   },
   {
-    "id": 24,
+    "id": 22,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -360,7 +330,7 @@
     "ticketUrl": "https://islandetickets.com/event/Lights-off-lost-at-sea"
   },
   {
-    "id": 25,
+    "id": 23,
     "y": 2026,
     "m": 11,
     "d": 5,
@@ -375,7 +345,7 @@
     "ticketUrl": "https://islandetickets.com/event/dreampopupdbar"
   },
   {
-    "id": 26,
+    "id": 24,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -390,7 +360,7 @@
     "ticketUrl": "https://islandetickets.com/event/Dirtysantajouvertii"
   },
   {
-    "id": 27,
+    "id": 25,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -405,7 +375,7 @@
     "ticketUrl": "https://islandetickets.com/event/rhand-ccp-2026"
   },
   {
-    "id": 28,
+    "id": 26,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -420,7 +390,7 @@
     "ticketUrl": "https://islandetickets.com/event/s26"
   },
   {
-    "id": 29,
+    "id": 27,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -435,7 +405,7 @@
     "ticketUrl": "https://islandetickets.com/event/Blueaffair"
   },
   {
-    "id": 30,
+    "id": 28,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -450,7 +420,7 @@
     "ticketUrl": "https://islandetickets.com/event/LoveBoat26"
   },
   {
-    "id": 31,
+    "id": 29,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -465,7 +435,7 @@
     "ticketUrl": "https://islandetickets.com/event/Rum-Brunch-Christmas-Soiree"
   },
   {
-    "id": 32,
+    "id": 30,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -480,7 +450,7 @@
     "ticketUrl": "https://islandetickets.com/event/WRYS"
   },
   {
-    "id": 33,
+    "id": 31,
     "y": 2026,
     "m": 11,
     "d": 6,
@@ -495,7 +465,7 @@
     "ticketUrl": "https://islandetickets.com/event/Midnight-Robber-Live"
   },
   {
-    "id": 34,
+    "id": 32,
     "y": 2026,
     "m": 11,
     "d": 7,
@@ -510,7 +480,7 @@
     "ticketUrl": "https://islandetickets.com/event/Invention-Skills"
   },
   {
-    "id": 35,
+    "id": 33,
     "y": 2026,
     "m": 11,
     "d": 9,
@@ -525,7 +495,7 @@
     "ticketUrl": "https://islandetickets.com/event/WW091226"
   },
   {
-    "id": 36,
+    "id": 34,
     "y": 2026,
     "m": 11,
     "d": 9,
@@ -540,7 +510,7 @@
     "ticketUrl": "https://islandetickets.com/event/entrepreneursofficechrismasparty"
   },
   {
-    "id": 37,
+    "id": 35,
     "y": 2026,
     "m": 11,
     "d": 10,
@@ -555,7 +525,22 @@
     "ticketUrl": "https://islandetickets.com/event/TT101226"
   },
   {
-    "id": 38,
+    "id": 36,
+    "y": 2026,
+    "m": 11,
+    "d": 10,
+    "name": "XXIV CARAT SAFE CIRCLE",
+    "promoter": "XXIV(24) CARAT SERVICES",
+    "venue": "138 Roberts Street, Woodbrook",
+    "time": "5:27pm - 7:27pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/xxiv-carat-safe-circle-281089-8AnqRjiccG.jpg",
+    "ticketUrl": "https://islandetickets.com/event/XXIV24CARAT"
+  },
+  {
+    "id": 37,
     "y": 2026,
     "m": 11,
     "d": 10,
@@ -568,6 +553,21 @@
     "desc": "",
     "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/laugh-out-loud-ladies-edition-281304-RPYTDlg8Xc.jpg",
     "ticketUrl": "https://islandetickets.com/event/laughladies"
+  },
+  {
+    "id": 38,
+    "y": 2026,
+    "m": 11,
+    "d": 10,
+    "name": "The Staff Party",
+    "promoter": "Harbour Master",
+    "venue": "Harbour Master",
+    "time": "8:00pm - 12:00am",
+    "cat": "other",
+    "price": "$100 ",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/the-staff-party-281486-NxZETLOfJE.jpg",
+    "ticketUrl": "https://islandetickets.com/event/TheStaffParty"
   },
   {
     "id": 39,
@@ -964,6 +964,21 @@
     "y": 2026,
     "m": 11,
     "d": 13,
+    "name": "RE J'OUVERT NATION - PARANG EDITION",
+    "promoter": "RE J'OUVERT NATION",
+    "venue": "ABOARD THE EMBASSY YACHT at KINGS WHARF SAN FERNANDO",
+    "time": "4:00pm - 8:00pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/re-j-ouvert-nation-parang-edition-281480-PhqyxoVmjH.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Rejouvertnation"
+  },
+  {
+    "id": 66,
+    "y": 2026,
+    "m": 11,
+    "d": 13,
     "name": "THE NIGHT BEFORE",
     "promoter": "Live in Love Events",
     "venue": "Trinidad",
@@ -975,7 +990,7 @@
     "ticketUrl": "https://islandetickets.com/event/THE-NIGHT-BEFORE"
   },
   {
-    "id": 66,
+    "id": 67,
     "y": 2026,
     "m": 11,
     "d": 16,
@@ -990,7 +1005,7 @@
     "ticketUrl": "https://islandetickets.com/event/WW161226"
   },
   {
-    "id": 67,
+    "id": 68,
     "y": 2026,
     "m": 11,
     "d": 16,
@@ -1005,7 +1020,22 @@
     "ticketUrl": "https://islandetickets.com/event/10for20tsa"
   },
   {
-    "id": 68,
+    "id": 69,
+    "y": 2026,
+    "m": 11,
+    "d": 16,
+    "name": "Sound Gallery Vol.1",
+    "promoter": "The Sound Gallery",
+    "venue": "Sip on the Ave: 63 Ariapita Ave, Port of Spain",
+    "time": "9:00pm - 3:00am",
+    "cat": "other",
+    "price": "$60",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/sound-gallery-vol-1-281485-JU9holWNAT.jpg",
+    "ticketUrl": "https://islandetickets.com/event/TheSoundGallery"
+  },
+  {
+    "id": 70,
     "y": 2026,
     "m": 11,
     "d": 17,
@@ -1020,7 +1050,7 @@
     "ticketUrl": "https://islandetickets.com/event/TT171226"
   },
   {
-    "id": 69,
+    "id": 71,
     "y": 2026,
     "m": 11,
     "d": 17,
@@ -1035,7 +1065,7 @@
     "ticketUrl": "https://islandetickets.com/event/Ghot-xmas"
   },
   {
-    "id": 70,
+    "id": 72,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1050,7 +1080,7 @@
     "ticketUrl": "https://islandetickets.com/event/SMovieFundraiser-C3"
   },
   {
-    "id": 71,
+    "id": 73,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1065,7 +1095,7 @@
     "ticketUrl": "https://islandetickets.com/event/blackcakesorrel3"
   },
   {
-    "id": 72,
+    "id": 74,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1080,7 +1110,7 @@
     "ticketUrl": "https://islandetickets.com/event/FF181226"
   },
   {
-    "id": 73,
+    "id": 75,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1095,7 +1125,7 @@
     "ticketUrl": "https://islandetickets.com/event/Santassecret"
   },
   {
-    "id": 74,
+    "id": 76,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1110,7 +1140,7 @@
     "ticketUrl": "https://islandetickets.com/event/BVB"
   },
   {
-    "id": 75,
+    "id": 77,
     "y": 2026,
     "m": 11,
     "d": 18,
@@ -1125,7 +1155,7 @@
     "ticketUrl": "https://islandetickets.com/event/Xmas"
   },
   {
-    "id": 76,
+    "id": 78,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1140,7 +1170,7 @@
     "ticketUrl": "https://islandetickets.com/event/CLOCKED-OUT"
   },
   {
-    "id": 77,
+    "id": 79,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1155,7 +1185,7 @@
     "ticketUrl": "https://islandetickets.com/event/bisou-sq"
   },
   {
-    "id": 78,
+    "id": 80,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1170,7 +1200,22 @@
     "ticketUrl": "https://islandetickets.com/event/ARMWARS"
   },
   {
-    "id": 79,
+    "id": 81,
+    "y": 2026,
+    "m": 11,
+    "d": 19,
+    "name": "Ignite",
+    "promoter": "PNM NATIONAL YOUTH LEAGUE",
+    "venue": "TBD",
+    "time": "6:00pm - 2:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/ignite-281483-wXxRVBeNuB.jpg",
+    "ticketUrl": "https://islandetickets.com/event/NYL"
+  },
+  {
+    "id": 82,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1185,7 +1230,7 @@
     "ticketUrl": "https://islandetickets.com/event/LegendofSantaSapaSat"
   },
   {
-    "id": 80,
+    "id": 83,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1200,7 +1245,7 @@
     "ticketUrl": "https://islandetickets.com/event/smallfinals2027"
   },
   {
-    "id": 81,
+    "id": 84,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1215,7 +1260,7 @@
     "ticketUrl": "https://islandetickets.com/event/headliner"
   },
   {
-    "id": 82,
+    "id": 85,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1230,7 +1275,7 @@
     "ticketUrl": "https://islandetickets.com/event/SOCAPARANG2026"
   },
   {
-    "id": 83,
+    "id": 86,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1245,7 +1290,7 @@
     "ticketUrl": "https://islandetickets.com/event/projectxiv"
   },
   {
-    "id": 84,
+    "id": 87,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1260,7 +1305,7 @@
     "ticketUrl": "https://islandetickets.com/event/PorkandWildFiesta2026"
   },
   {
-    "id": 85,
+    "id": 88,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1275,7 +1320,7 @@
     "ticketUrl": "https://islandetickets.com/event/paininportofspain"
   },
   {
-    "id": 86,
+    "id": 89,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1290,7 +1335,7 @@
     "ticketUrl": "https://islandetickets.com/event/ParangWithRome2026"
   },
   {
-    "id": 87,
+    "id": 90,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1305,7 +1350,7 @@
     "ticketUrl": "https://islandetickets.com/event/SS191226"
   },
   {
-    "id": 88,
+    "id": 91,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1320,7 +1365,7 @@
     "ticketUrl": "https://islandetickets.com/event/PATT"
   },
   {
-    "id": 89,
+    "id": 92,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1335,7 +1380,7 @@
     "ticketUrl": "https://islandetickets.com/event/HOUSEofRAJ-VICECITY"
   },
   {
-    "id": 90,
+    "id": 93,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1350,7 +1395,7 @@
     "ticketUrl": "https://islandetickets.com/event/fuzhunights2"
   },
   {
-    "id": 91,
+    "id": 94,
     "y": 2026,
     "m": 11,
     "d": 19,
@@ -1365,7 +1410,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsislandeticketscomevent281046"
   },
   {
-    "id": 92,
+    "id": 95,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1380,7 +1425,7 @@
     "ticketUrl": "https://islandetickets.com/event/NexUpArise"
   },
   {
-    "id": 93,
+    "id": 96,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1395,7 +1440,7 @@
     "ticketUrl": "https://islandetickets.com/event/Beach-Hopping-DDI"
   },
   {
-    "id": 94,
+    "id": 97,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1410,7 +1455,7 @@
     "ticketUrl": "https://islandetickets.com/event/Christmas-treat-fun-day-extravaganza"
   },
   {
-    "id": 95,
+    "id": 98,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1425,7 +1470,7 @@
     "ticketUrl": "https://islandetickets.com/event/RBChristmas"
   },
   {
-    "id": 96,
+    "id": 99,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1440,7 +1485,7 @@
     "ticketUrl": "https://islandetickets.com/event/Forest-Reserve"
   },
   {
-    "id": 97,
+    "id": 100,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1455,7 +1500,7 @@
     "ticketUrl": "https://islandetickets.com/event/PARANG-CRUISE-2026"
   },
   {
-    "id": 98,
+    "id": 101,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1470,7 +1515,7 @@
     "ticketUrl": "https://islandetickets.com/event/Christmaswishlistbingo"
   },
   {
-    "id": 99,
+    "id": 102,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1485,7 +1530,7 @@
     "ticketUrl": "https://islandetickets.com/event/Casa26"
   },
   {
-    "id": 100,
+    "id": 103,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1500,7 +1545,7 @@
     "ticketUrl": "https://islandetickets.com/event/LegendofSantaSapaSun"
   },
   {
-    "id": 101,
+    "id": 104,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1515,7 +1560,7 @@
     "ticketUrl": "https://islandetickets.com/event/Believe2026"
   },
   {
-    "id": 102,
+    "id": 105,
     "y": 2026,
     "m": 11,
     "d": 20,
@@ -1530,7 +1575,7 @@
     "ticketUrl": "https://islandetickets.com/event/dsumtinglime"
   },
   {
-    "id": 103,
+    "id": 106,
     "y": 2026,
     "m": 11,
     "d": 21,
@@ -1545,7 +1590,7 @@
     "ticketUrl": "https://islandetickets.com/event/SMovieFundraiser-POS"
   },
   {
-    "id": 104,
+    "id": 107,
     "y": 2026,
     "m": 11,
     "d": 21,
@@ -1560,7 +1605,7 @@
     "ticketUrl": "https://islandetickets.com/event/mondaymadnessparang2026"
   },
   {
-    "id": 105,
+    "id": 108,
     "y": 2026,
     "m": 11,
     "d": 23,
@@ -1575,7 +1620,7 @@
     "ticketUrl": "https://islandetickets.com/event/WW231226"
   },
   {
-    "id": 106,
+    "id": 109,
     "y": 2026,
     "m": 11,
     "d": 23,
@@ -1590,7 +1635,7 @@
     "ticketUrl": "https://islandetickets.com/event/mistletoe-madness"
   },
   {
-    "id": 107,
+    "id": 110,
     "y": 2026,
     "m": 11,
     "d": 23,
@@ -1605,7 +1650,7 @@
     "ticketUrl": "https://islandetickets.com/event/josiesjamandjingle2026"
   },
   {
-    "id": 108,
+    "id": 111,
     "y": 2026,
     "m": 11,
     "d": 24,
@@ -1620,7 +1665,7 @@
     "ticketUrl": "https://islandetickets.com/event/TT241226"
   },
   {
-    "id": 109,
+    "id": 112,
     "y": 2026,
     "m": 11,
     "d": 25,
@@ -1635,7 +1680,7 @@
     "ticketUrl": "https://islandetickets.com/event/FF251226"
   },
   {
-    "id": 110,
+    "id": 113,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1650,7 +1695,7 @@
     "ticketUrl": "https://islandetickets.com/event/VEYLA"
   },
   {
-    "id": 111,
+    "id": 114,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1665,7 +1710,7 @@
     "ticketUrl": "https://islandetickets.com/event/socaandsorrel"
   },
   {
-    "id": 112,
+    "id": 115,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1680,7 +1725,7 @@
     "ticketUrl": "https://islandetickets.com/event/pork"
   },
   {
-    "id": 113,
+    "id": 116,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1695,7 +1740,7 @@
     "ticketUrl": "https://islandetickets.com/event/TrincityParang2"
   },
   {
-    "id": 114,
+    "id": 117,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1710,7 +1755,7 @@
     "ticketUrl": "https://islandetickets.com/event/allstarxmas"
   },
   {
-    "id": 115,
+    "id": 118,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1725,7 +1770,7 @@
     "ticketUrl": "https://islandetickets.com/event/SS261226"
   },
   {
-    "id": 116,
+    "id": 119,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1740,7 +1785,7 @@
     "ticketUrl": "https://islandetickets.com/event/SANTAS-LAST-LAP"
   },
   {
-    "id": 117,
+    "id": 120,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1755,7 +1800,7 @@
     "ticketUrl": "https://islandetickets.com/event/uglysweateratl"
   },
   {
-    "id": 118,
+    "id": 121,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1770,7 +1815,7 @@
     "ticketUrl": "https://islandetickets.com/event/Platinum-events-coming-in-brawling"
   },
   {
-    "id": 119,
+    "id": 122,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1785,7 +1830,7 @@
     "ticketUrl": "https://islandetickets.com/event/forbidden"
   },
   {
-    "id": 120,
+    "id": 123,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1800,7 +1845,7 @@
     "ticketUrl": "https://islandetickets.com/event/Wishlist26"
   },
   {
-    "id": 121,
+    "id": 124,
     "y": 2026,
     "m": 11,
     "d": 26,
@@ -1815,7 +1860,7 @@
     "ticketUrl": "https://islandetickets.com/event/Jammboat"
   },
   {
-    "id": 122,
+    "id": 125,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1830,7 +1875,7 @@
     "ticketUrl": "https://islandetickets.com/event/Nolimits"
   },
   {
-    "id": 123,
+    "id": 126,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1845,7 +1890,22 @@
     "ticketUrl": "https://islandetickets.com/event/Beach-club"
   },
   {
-    "id": 124,
+    "id": 127,
+    "y": 2026,
+    "m": 11,
+    "d": 27,
+    "name": "SOL",
+    "promoter": "Cafe Nirvana",
+    "venue": "CRUISING ALONG BUCCOO REEF, LAGOON, NYLON POOL AND NO MAN'S LAND IN TOBAGO",
+    "time": "3:00pm - 6:30pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/sol-281481-fbELv18E0q.jpg",
+    "ticketUrl": "https://islandetickets.com/event/SOLSUNSETCRUISE"
+  },
+  {
+    "id": 128,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1860,7 +1920,7 @@
     "ticketUrl": "https://islandetickets.com/event/STARTITMVP"
   },
   {
-    "id": 125,
+    "id": 129,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1871,11 +1931,11 @@
     "cat": "other",
     "price": "See ticket link",
     "desc": "",
-    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/holidazed-4-281294-EK3Y6fkpgC.jpg",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/holidazed-4-281294-eYPYEKoKCq.jpg",
     "ticketUrl": "https://islandetickets.com/event/holidazed4"
   },
   {
-    "id": 126,
+    "id": 130,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1890,7 +1950,7 @@
     "ticketUrl": "https://islandetickets.com/event/Paja-Mas"
   },
   {
-    "id": 127,
+    "id": 131,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1905,7 +1965,7 @@
     "ticketUrl": "https://islandetickets.com/event/Short-skirt-naughty-or-nice"
   },
   {
-    "id": 128,
+    "id": 132,
     "y": 2026,
     "m": 11,
     "d": 27,
@@ -1920,7 +1980,7 @@
     "ticketUrl": "https://islandetickets.com/event/Azura27"
   },
   {
-    "id": 129,
+    "id": 133,
     "y": 2026,
     "m": 11,
     "d": 29,
@@ -1935,7 +1995,7 @@
     "ticketUrl": "https://islandetickets.com/event/NYX"
   },
   {
-    "id": 130,
+    "id": 134,
     "y": 2026,
     "m": 11,
     "d": 30,
@@ -1950,7 +2010,7 @@
     "ticketUrl": "https://islandetickets.com/event/WW301226"
   },
   {
-    "id": 131,
+    "id": 135,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -1965,7 +2025,7 @@
     "ticketUrl": "https://islandetickets.com/event/lushexp"
   },
   {
-    "id": 132,
+    "id": 136,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -1980,7 +2040,7 @@
     "ticketUrl": "https://islandetickets.com/event/BlvckSaint"
   },
   {
-    "id": 133,
+    "id": 137,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -1995,7 +2055,7 @@
     "ticketUrl": "https://islandetickets.com/event/TT311226"
   },
   {
-    "id": 134,
+    "id": 138,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -2010,7 +2070,7 @@
     "ticketUrl": "https://islandetickets.com/event/theredcarpetevent"
   },
   {
-    "id": 135,
+    "id": 139,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -2025,7 +2085,7 @@
     "ticketUrl": "https://islandetickets.com/event/MetGala2027"
   },
   {
-    "id": 136,
+    "id": 140,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -2040,7 +2100,7 @@
     "ticketUrl": "https://islandetickets.com/event/Island-Vibes-Aloha-2027"
   },
   {
-    "id": 137,
+    "id": 141,
     "y": 2026,
     "m": 11,
     "d": 31,
@@ -2055,7 +2115,22 @@
     "ticketUrl": "https://islandetickets.com/event/Masquerave"
   },
   {
-    "id": 138,
+    "id": 142,
+    "y": 2026,
+    "m": 11,
+    "d": 31,
+    "name": "Bubbles After Dark",
+    "promoter": "Dj Gio Entertainment",
+    "venue": "The Piazza, Pegasus Suits and Corporate Centre",
+    "time": "10:00pm - 2:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/bubbles-after-dark-281492-h16C8PJ0e8.jpg",
+    "ticketUrl": "https://islandetickets.com/event/BubblesAfterDark"
+  },
+  {
+    "id": 143,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2070,7 +2145,7 @@
     "ticketUrl": "https://islandetickets.com/event/Dungeonballdrop"
   },
   {
-    "id": 139,
+    "id": 144,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2085,7 +2160,7 @@
     "ticketUrl": "https://islandetickets.com/event/DayOne2027"
   },
   {
-    "id": 140,
+    "id": 145,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2100,7 +2175,7 @@
     "ticketUrl": "https://islandetickets.com/event/newyearnewme"
   },
   {
-    "id": 141,
+    "id": 146,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2115,7 +2190,7 @@
     "ticketUrl": "https://islandetickets.com/event/1ST-JAM-2027"
   },
   {
-    "id": 142,
+    "id": 147,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2130,7 +2205,7 @@
     "ticketUrl": "https://islandetickets.com/event/SocaFirst2027"
   },
   {
-    "id": 143,
+    "id": 148,
     "y": 2027,
     "m": 0,
     "d": 1,
@@ -2145,7 +2220,7 @@
     "ticketUrl": "https://islandetickets.com/event/Its-A-Family-Affair"
   },
   {
-    "id": 144,
+    "id": 149,
     "y": 2027,
     "m": 0,
     "d": 2,
@@ -2160,7 +2235,7 @@
     "ticketUrl": "https://islandetickets.com/event/Debut"
   },
   {
-    "id": 145,
+    "id": 150,
     "y": 2027,
     "m": 0,
     "d": 2,
@@ -2175,7 +2250,22 @@
     "ticketUrl": "https://islandetickets.com/event/TIDEWILD"
   },
   {
-    "id": 146,
+    "id": 151,
+    "y": 2027,
+    "m": 0,
+    "d": 2,
+    "name": "Africa In We Carnival",
+    "promoter": "Kambule Performing Arts Collective",
+    "venue": "Ile Park, Caura",
+    "time": "3:00pm - 5:30pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/africa-in-we-carnival-281482-EeVZISD36U.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Kambule-AfricaInWeCarnival"
+  },
+  {
+    "id": 152,
     "y": 2027,
     "m": 0,
     "d": 2,
@@ -2190,7 +2280,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpswwwfacebookcomsharep1BhwsDPb6Kmibex"
   },
   {
-    "id": 147,
+    "id": 153,
     "y": 2027,
     "m": 0,
     "d": 2,
@@ -2205,7 +2295,7 @@
     "ticketUrl": "https://islandetickets.com/event/SJCPOS2016"
   },
   {
-    "id": 148,
+    "id": 154,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2220,7 +2310,7 @@
     "ticketUrl": "https://islandetickets.com/event/JOTL-BLANC"
   },
   {
-    "id": 149,
+    "id": 155,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2235,7 +2325,7 @@
     "ticketUrl": "https://islandetickets.com/event/thecoffeerunwestside"
   },
   {
-    "id": 150,
+    "id": 156,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2250,7 +2340,7 @@
     "ticketUrl": "https://islandetickets.com/event/sosweet27"
   },
   {
-    "id": 151,
+    "id": 157,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2265,7 +2355,7 @@
     "ticketUrl": "https://islandetickets.com/event/Frenchtoast27"
   },
   {
-    "id": 152,
+    "id": 158,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2280,7 +2370,7 @@
     "ticketUrl": "https://islandetickets.com/event/ciao27"
   },
   {
-    "id": 153,
+    "id": 159,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2295,7 +2385,7 @@
     "ticketUrl": "https://islandetickets.com/event/FIORE2027"
   },
   {
-    "id": 154,
+    "id": 160,
     "y": 2027,
     "m": 0,
     "d": 3,
@@ -2310,7 +2400,7 @@
     "ticketUrl": "https://islandetickets.com/event/sokainmoka27"
   },
   {
-    "id": 155,
+    "id": 161,
     "y": 2027,
     "m": 0,
     "d": 8,
@@ -2325,7 +2415,7 @@
     "ticketUrl": "https://islandetickets.com/event/Recharg"
   },
   {
-    "id": 156,
+    "id": 162,
     "y": 2027,
     "m": 0,
     "d": 8,
@@ -2340,7 +2430,7 @@
     "ticketUrl": "https://islandetickets.com/event/schooler-5"
   },
   {
-    "id": 157,
+    "id": 163,
     "y": 2027,
     "m": 0,
     "d": 8,
@@ -2355,7 +2445,7 @@
     "ticketUrl": "https://islandetickets.com/event/PourDecisionsOverboard"
   },
   {
-    "id": 158,
+    "id": 164,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2370,7 +2460,7 @@
     "ticketUrl": "https://islandetickets.com/event/Flare-First-Pump"
   },
   {
-    "id": 159,
+    "id": 165,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2385,7 +2475,7 @@
     "ticketUrl": "https://islandetickets.com/event/Soley"
   },
   {
-    "id": 160,
+    "id": 166,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2400,7 +2490,7 @@
     "ticketUrl": "https://islandetickets.com/event/SunsetSoireeOrange"
   },
   {
-    "id": 161,
+    "id": 167,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2415,7 +2505,7 @@
     "ticketUrl": "https://islandetickets.com/event/HNC-Cooler-Experience"
   },
   {
-    "id": 162,
+    "id": 168,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2430,7 +2520,7 @@
     "ticketUrl": "https://islandetickets.com/event/Blume2027"
   },
   {
-    "id": 163,
+    "id": 169,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2445,7 +2535,7 @@
     "ticketUrl": "https://islandetickets.com/event/Linkupnfete"
   },
   {
-    "id": 164,
+    "id": 170,
     "y": 2027,
     "m": 0,
     "d": 9,
@@ -2460,7 +2550,7 @@
     "ticketUrl": "https://islandetickets.com/event/UNDERCOVER2027"
   },
   {
-    "id": 165,
+    "id": 171,
     "y": 2027,
     "m": 0,
     "d": 10,
@@ -2475,7 +2565,7 @@
     "ticketUrl": "https://islandetickets.com/event/BBB27"
   },
   {
-    "id": 166,
+    "id": 172,
     "y": 2027,
     "m": 0,
     "d": 10,
@@ -2490,7 +2580,7 @@
     "ticketUrl": "https://islandetickets.com/event/KidivalKidsFete"
   },
   {
-    "id": 167,
+    "id": 173,
     "y": 2027,
     "m": 0,
     "d": 10,
@@ -2505,7 +2595,7 @@
     "ticketUrl": "https://islandetickets.com/event/Sunset-the-golden-hour"
   },
   {
-    "id": 168,
+    "id": 174,
     "y": 2027,
     "m": 0,
     "d": 10,
@@ -2520,7 +2610,7 @@
     "ticketUrl": "https://islandetickets.com/event/micaltejamas2027"
   },
   {
-    "id": 169,
+    "id": 175,
     "y": 2027,
     "m": 0,
     "d": 15,
@@ -2535,7 +2625,7 @@
     "ticketUrl": "https://islandetickets.com/event/Mayhem-on-the-seas"
   },
   {
-    "id": 170,
+    "id": 176,
     "y": 2027,
     "m": 0,
     "d": 15,
@@ -2550,7 +2640,7 @@
     "ticketUrl": "https://islandetickets.com/event/lfc"
   },
   {
-    "id": 171,
+    "id": 177,
     "y": 2027,
     "m": 0,
     "d": 15,
@@ -2565,7 +2655,7 @@
     "ticketUrl": "https://islandetickets.com/event/FreedomCarnival27"
   },
   {
-    "id": 172,
+    "id": 178,
     "y": 2027,
     "m": 0,
     "d": 15,
@@ -2580,7 +2670,7 @@
     "ticketUrl": "https://islandetickets.com/event/byatch2027"
   },
   {
-    "id": 173,
+    "id": 179,
     "y": 2027,
     "m": 0,
     "d": 16,
@@ -2595,7 +2685,7 @@
     "ticketUrl": "https://islandetickets.com/event/XperienceAmazonia2027"
   },
   {
-    "id": 174,
+    "id": 180,
     "y": 2027,
     "m": 0,
     "d": 16,
@@ -2610,7 +2700,7 @@
     "ticketUrl": "https://islandetickets.com/event/ddi2027"
   },
   {
-    "id": 175,
+    "id": 181,
     "y": 2027,
     "m": 0,
     "d": 16,
@@ -2625,7 +2715,7 @@
     "ticketUrl": "https://islandetickets.com/event/868-wa-open-house-day1"
   },
   {
-    "id": 176,
+    "id": 182,
     "y": 2027,
     "m": 0,
     "d": 16,
@@ -2640,7 +2730,22 @@
     "ticketUrl": "https://islandetickets.com/event/HCxTW2"
   },
   {
-    "id": 177,
+    "id": 183,
+    "y": 2027,
+    "m": 0,
+    "d": 16,
+    "name": "Tiny Tent - Mas, Lavway and Kaiso Fuh So!",
+    "promoter": "Kambule Performing Arts Collective",
+    "venue": "Gallus Street, Woodbrook, Port of Spain",
+    "time": "5:00pm - 7:30pm",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/tiny-tent-mas-lavway-and-kaiso-fuh-so-281479-Ccn7ylU41d.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Kambule-Tiny-Tent"
+  },
+  {
+    "id": 184,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2655,7 +2760,7 @@
     "ticketUrl": "https://islandetickets.com/event/North-Coast-Paradise-Tour"
   },
   {
-    "id": 178,
+    "id": 185,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2670,7 +2775,7 @@
     "ticketUrl": "https://islandetickets.com/event/HOTSUNSOCA27"
   },
   {
-    "id": 179,
+    "id": 186,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2685,7 +2790,7 @@
     "ticketUrl": "https://islandetickets.com/event/868-wa-open-house-day2"
   },
   {
-    "id": 180,
+    "id": 187,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2700,7 +2805,7 @@
     "ticketUrl": "https://islandetickets.com/event/YouMeSoca-ShadesofSunset"
   },
   {
-    "id": 181,
+    "id": 188,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2715,7 +2820,7 @@
     "ticketUrl": "https://islandetickets.com/event/ACLASSNEONCARNIVAL"
   },
   {
-    "id": 182,
+    "id": 189,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2730,7 +2835,7 @@
     "ticketUrl": "https://islandetickets.com/event/PREStige-Fete-Origins"
   },
   {
-    "id": 183,
+    "id": 190,
     "y": 2027,
     "m": 0,
     "d": 17,
@@ -2745,7 +2850,7 @@
     "ticketUrl": "https://islandetickets.com/event/SolOfSoca2027"
   },
   {
-    "id": 184,
+    "id": 191,
     "y": 2027,
     "m": 0,
     "d": 21,
@@ -2760,7 +2865,7 @@
     "ticketUrl": "https://islandetickets.com/event/RealAuthenticEnergyTT"
   },
   {
-    "id": 185,
+    "id": 192,
     "y": 2027,
     "m": 0,
     "d": 22,
@@ -2775,7 +2880,7 @@
     "ticketUrl": "https://islandetickets.com/event/TheFashionArch"
   },
   {
-    "id": 186,
+    "id": 193,
     "y": 2027,
     "m": 0,
     "d": 22,
@@ -2790,7 +2895,7 @@
     "ticketUrl": "https://islandetickets.com/event/FETEYARD2027"
   },
   {
-    "id": 187,
+    "id": 194,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2805,7 +2910,7 @@
     "ticketUrl": "https://islandetickets.com/event/ParaminParadiseTour"
   },
   {
-    "id": 188,
+    "id": 195,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2820,7 +2925,7 @@
     "ticketUrl": "https://islandetickets.com/event/Trini-Soca-Cruise-2027"
   },
   {
-    "id": 189,
+    "id": 196,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2835,7 +2940,7 @@
     "ticketUrl": "https://islandetickets.com/event/SOLSET27"
   },
   {
-    "id": 190,
+    "id": 197,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2850,7 +2955,7 @@
     "ticketUrl": "https://islandetickets.com/event/FETEGALAVALLINCLUSIVE"
   },
   {
-    "id": 191,
+    "id": 198,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2865,7 +2970,7 @@
     "ticketUrl": "https://islandetickets.com/event/QRCFeteAscendance"
   },
   {
-    "id": 192,
+    "id": 199,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2880,7 +2985,7 @@
     "ticketUrl": "https://islandetickets.com/event/FeteLovers2027"
   },
   {
-    "id": 193,
+    "id": 200,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2895,7 +3000,7 @@
     "ticketUrl": "https://islandetickets.com/event/Good-Vibes-Crew"
   },
   {
-    "id": 194,
+    "id": 201,
     "y": 2027,
     "m": 0,
     "d": 23,
@@ -2910,7 +3015,7 @@
     "ticketUrl": "https://islandetickets.com/event/BUSSAHWINE"
   },
   {
-    "id": 195,
+    "id": 202,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -2925,7 +3030,7 @@
     "ticketUrl": "https://islandetickets.com/event/UntamedJouvertCarnival"
   },
   {
-    "id": 196,
+    "id": 203,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -2940,7 +3045,7 @@
     "ticketUrl": "https://islandetickets.com/event/TheDeclarationofPeaceJouvertParty"
   },
   {
-    "id": 197,
+    "id": 204,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -2955,7 +3060,7 @@
     "ticketUrl": "https://islandetickets.com/event/YorkeND"
   },
   {
-    "id": 198,
+    "id": 205,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -2970,7 +3075,7 @@
     "ticketUrl": "https://islandetickets.com/event/RazeBreakfast"
   },
   {
-    "id": 199,
+    "id": 206,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -2985,7 +3090,7 @@
     "ticketUrl": "https://islandetickets.com/event/KidsKingdomCampCarnival"
   },
   {
-    "id": 200,
+    "id": 207,
     "y": 2027,
     "m": 0,
     "d": 24,
@@ -3000,7 +3105,7 @@
     "ticketUrl": "https://islandetickets.com/event/savannahparty2027"
   },
   {
-    "id": 201,
+    "id": 208,
     "y": 2027,
     "m": 0,
     "d": 26,
@@ -3015,7 +3120,7 @@
     "ticketUrl": "https://islandetickets.com/event/Strippedtj"
   },
   {
-    "id": 202,
+    "id": 209,
     "y": 2027,
     "m": 0,
     "d": 27,
@@ -3030,7 +3135,7 @@
     "ticketUrl": "https://islandetickets.com/event/foreigncurrency2027"
   },
   {
-    "id": 203,
+    "id": 210,
     "y": 2027,
     "m": 0,
     "d": 29,
@@ -3045,7 +3150,7 @@
     "ticketUrl": "https://islandetickets.com/event/CHILL-2027-COOLER-FETE"
   },
   {
-    "id": 204,
+    "id": 211,
     "y": 2027,
     "m": 0,
     "d": 29,
@@ -3060,7 +3165,7 @@
     "ticketUrl": "https://islandetickets.com/event/EMBRACECARNIVAL"
   },
   {
-    "id": 205,
+    "id": 212,
     "y": 2027,
     "m": 0,
     "d": 29,
@@ -3075,7 +3180,7 @@
     "ticketUrl": "https://islandetickets.com/event/ULTRAFETE1"
   },
   {
-    "id": 206,
+    "id": 213,
     "y": 2027,
     "m": 0,
     "d": 29,
@@ -3090,7 +3195,22 @@
     "ticketUrl": "https://islandetickets.com/event/THEGREATESTFRIDAY2027"
   },
   {
-    "id": 207,
+    "id": 214,
+    "y": 2027,
+    "m": 0,
+    "d": 29,
+    "name": "Reset Cooler Fete",
+    "promoter": "Nightfall Mas",
+    "venue": "SoundForge",
+    "time": "9:00pm - 3:00am",
+    "cat": "cooler",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/reset-cooler-fete-281488-RjYdiREIET.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Nightfallmas"
+  },
+  {
+    "id": 215,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3105,7 +3225,7 @@
     "ticketUrl": "https://islandetickets.com/event/stinkanddutty2027"
   },
   {
-    "id": 208,
+    "id": 216,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3120,7 +3240,7 @@
     "ticketUrl": "https://islandetickets.com/event/ColoursRiotNBADiegoSecAlumni"
   },
   {
-    "id": 209,
+    "id": 217,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3135,7 +3255,7 @@
     "ticketUrl": "https://islandetickets.com/event/Repyuhbandflagparty"
   },
   {
-    "id": 210,
+    "id": 218,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3150,7 +3270,7 @@
     "ticketUrl": "https://islandetickets.com/event/TilWeTipsy"
   },
   {
-    "id": 211,
+    "id": 219,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3165,7 +3285,7 @@
     "ticketUrl": "https://islandetickets.com/event/PalmistePeopleSOM"
   },
   {
-    "id": 212,
+    "id": 220,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3180,7 +3300,22 @@
     "ticketUrl": "https://islandetickets.com/event/socavillage27"
   },
   {
-    "id": 213,
+    "id": 221,
+    "y": 2027,
+    "m": 0,
+    "d": 30,
+    "name": "REUNION 2027: GrandeVerse",
+    "promoter": "Onstage Entertainment Limited",
+    "venue": "Sinanan Car Park, Sangre Grande",
+    "time": "9:00pm - 4:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/reunion-2027-grandeverse-281473-GLJETp9c47.jpg",
+    "ticketUrl": "https://islandetickets.com/event/reunion2027"
+  },
+  {
+    "id": 222,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3195,7 +3330,7 @@
     "ticketUrl": "https://islandetickets.com/event/afterglow2027"
   },
   {
-    "id": 214,
+    "id": 223,
     "y": 2027,
     "m": 0,
     "d": 30,
@@ -3210,7 +3345,7 @@
     "ticketUrl": "https://islandetickets.com/event/Jus-FriendZsHouseCoolerParty14"
   },
   {
-    "id": 215,
+    "id": 224,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3225,7 +3360,7 @@
     "ticketUrl": "https://islandetickets.com/event/RiseNasty"
   },
   {
-    "id": 216,
+    "id": 225,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3240,7 +3375,7 @@
     "ticketUrl": "https://islandetickets.com/event/ADDICTIONPREMIUMALLINCLUSIVEBREAKFASTPAR"
   },
   {
-    "id": 217,
+    "id": 226,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3255,7 +3390,7 @@
     "ticketUrl": "https://islandetickets.com/event/breakfete"
   },
   {
-    "id": 218,
+    "id": 227,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3270,7 +3405,7 @@
     "ticketUrl": "https://islandetickets.com/event/lgbtbrunch"
   },
   {
-    "id": 219,
+    "id": 228,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3285,7 +3420,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsislandeticketscomevent280878"
   },
   {
-    "id": 220,
+    "id": 229,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3300,7 +3435,7 @@
     "ticketUrl": "https://islandetickets.com/event/VybeButterfly"
   },
   {
-    "id": 221,
+    "id": 230,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3315,7 +3450,7 @@
     "ticketUrl": "https://islandetickets.com/event/pwctheneweden"
   },
   {
-    "id": 222,
+    "id": 231,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3330,7 +3465,7 @@
     "ticketUrl": "https://islandetickets.com/event/Carnivalraftup2027"
   },
   {
-    "id": 223,
+    "id": 232,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3345,7 +3480,7 @@
     "ticketUrl": "https://islandetickets.com/event/wetnwild2027"
   },
   {
-    "id": 224,
+    "id": 233,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3360,7 +3495,7 @@
     "ticketUrl": "https://islandetickets.com/event/LyrikalLive"
   },
   {
-    "id": 225,
+    "id": 234,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3375,7 +3510,7 @@
     "ticketUrl": "https://islandetickets.com/event/Blossom-V-Paris"
   },
   {
-    "id": 226,
+    "id": 235,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3390,7 +3525,7 @@
     "ticketUrl": "https://islandetickets.com/event/Blossom-Nella-love"
   },
   {
-    "id": 227,
+    "id": 236,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3405,7 +3540,7 @@
     "ticketUrl": "https://islandetickets.com/event/SunsetBrunch2027"
   },
   {
-    "id": 228,
+    "id": 237,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3420,7 +3555,7 @@
     "ticketUrl": "https://islandetickets.com/event/Lavish2027"
   },
   {
-    "id": 229,
+    "id": 238,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3435,7 +3570,7 @@
     "ticketUrl": "https://islandetickets.com/event/FOUNDATIONFETE2027"
   },
   {
-    "id": 230,
+    "id": 239,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3450,7 +3585,7 @@
     "ticketUrl": "https://islandetickets.com/event/EDAY2027"
   },
   {
-    "id": 231,
+    "id": 240,
     "y": 2027,
     "m": 0,
     "d": 31,
@@ -3465,7 +3600,7 @@
     "ticketUrl": "https://islandetickets.com/event/mediumfinals2027"
   },
   {
-    "id": 232,
+    "id": 241,
     "y": 2027,
     "m": 1,
     "d": 1,
@@ -3480,7 +3615,7 @@
     "ticketUrl": "https://islandetickets.com/event/redlight"
   },
   {
-    "id": 233,
+    "id": 242,
     "y": 2027,
     "m": 1,
     "d": 1,
@@ -3495,7 +3630,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsislandeticketscomevent279921"
   },
   {
-    "id": 234,
+    "id": 243,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3510,7 +3645,7 @@
     "ticketUrl": "https://islandetickets.com/event/PreeDawn2027"
   },
   {
-    "id": 235,
+    "id": 244,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3525,7 +3660,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsislandeticketscomevent281216"
   },
   {
-    "id": 236,
+    "id": 245,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3540,7 +3675,7 @@
     "ticketUrl": "https://islandetickets.com/event/Kpayacooler"
   },
   {
-    "id": 237,
+    "id": 246,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3555,7 +3690,7 @@
     "ticketUrl": "https://islandetickets.com/event/pondegrass27"
   },
   {
-    "id": 238,
+    "id": 247,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3570,7 +3705,7 @@
     "ticketUrl": "https://islandetickets.com/event/SHHH-TRINIDAD27"
   },
   {
-    "id": 239,
+    "id": 248,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3585,7 +3720,7 @@
     "ticketUrl": "https://islandetickets.com/event/HOUSE-OF-VALEVIBE-COOLER-2027"
   },
   {
-    "id": 240,
+    "id": 249,
     "y": 2027,
     "m": 1,
     "d": 2,
@@ -3600,7 +3735,7 @@
     "ticketUrl": "https://islandetickets.com/event/Jabaholic2027"
   },
   {
-    "id": 241,
+    "id": 250,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3615,7 +3750,7 @@
     "ticketUrl": "https://islandetickets.com/event/TequilaSunrise2027"
   },
   {
-    "id": 242,
+    "id": 251,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3630,7 +3765,7 @@
     "ticketUrl": "https://islandetickets.com/event/AssumeCarnivalCoolerCruiseRUMEDITION"
   },
   {
-    "id": 243,
+    "id": 252,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3645,7 +3780,7 @@
     "ticketUrl": "https://islandetickets.com/event/RunawayCarnivalEdition"
   },
   {
-    "id": 244,
+    "id": 253,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3660,7 +3795,7 @@
     "ticketUrl": "https://islandetickets.com/event/citrus-tt-27"
   },
   {
-    "id": 245,
+    "id": 254,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3675,7 +3810,7 @@
     "ticketUrl": "https://islandetickets.com/event/WelimingWednesday"
   },
   {
-    "id": 246,
+    "id": 255,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3690,7 +3825,7 @@
     "ticketUrl": "https://islandetickets.com/event/_UCK-WORK-2027-COMBO"
   },
   {
-    "id": 247,
+    "id": 256,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3705,7 +3840,7 @@
     "ticketUrl": "https://islandetickets.com/event/Aloha-DDI"
   },
   {
-    "id": 248,
+    "id": 257,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3720,7 +3855,7 @@
     "ticketUrl": "https://islandetickets.com/event/_UCK-WORK-DDI-NECTAR-COMBO-2027"
   },
   {
-    "id": 249,
+    "id": 258,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3735,7 +3870,7 @@
     "ticketUrl": "https://islandetickets.com/event/nectar2027"
   },
   {
-    "id": 250,
+    "id": 259,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3750,7 +3885,7 @@
     "ticketUrl": "https://islandetickets.com/event/jlimett27"
   },
   {
-    "id": 251,
+    "id": 260,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3765,7 +3900,7 @@
     "ticketUrl": "https://islandetickets.com/event/GLP2027"
   },
   {
-    "id": 252,
+    "id": 261,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3780,7 +3915,7 @@
     "ticketUrl": "https://islandetickets.com/event/dj-jel-jusso-fete-2027"
   },
   {
-    "id": 253,
+    "id": 262,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3795,7 +3930,7 @@
     "ticketUrl": "https://islandetickets.com/event/DutyfreeCruise27"
   },
   {
-    "id": 254,
+    "id": 263,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3810,7 +3945,7 @@
     "ticketUrl": "https://islandetickets.com/event/crossroads2027"
   },
   {
-    "id": 255,
+    "id": 264,
     "y": 2027,
     "m": 1,
     "d": 3,
@@ -3825,7 +3960,7 @@
     "ticketUrl": "https://islandetickets.com/event/FunDistrict"
   },
   {
-    "id": 256,
+    "id": 265,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3840,7 +3975,7 @@
     "ticketUrl": "https://islandetickets.com/event/iUp2027"
   },
   {
-    "id": 257,
+    "id": 266,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3855,7 +3990,7 @@
     "ticketUrl": "https://islandetickets.com/event/Tomorrow-morning"
   },
   {
-    "id": 258,
+    "id": 267,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3870,7 +4005,7 @@
     "ticketUrl": "https://islandetickets.com/event/3dayfestival"
   },
   {
-    "id": 259,
+    "id": 268,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3885,7 +4020,7 @@
     "ticketUrl": "https://islandetickets.com/event/ambeachclub27"
   },
   {
-    "id": 260,
+    "id": 269,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3900,7 +4035,7 @@
     "ticketUrl": "https://islandetickets.com/event/BOOZYBOATIII"
   },
   {
-    "id": 261,
+    "id": 270,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3915,7 +4050,7 @@
     "ticketUrl": "https://islandetickets.com/event/AWOLTT2027"
   },
   {
-    "id": 262,
+    "id": 271,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3930,7 +4065,7 @@
     "ticketUrl": "https://islandetickets.com/event/0402202-Private-Carnival-Cruise"
   },
   {
-    "id": 263,
+    "id": 272,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3945,7 +4080,7 @@
     "ticketUrl": "https://islandetickets.com/event/NUDE-CARNIVAL-2027"
   },
   {
-    "id": 264,
+    "id": 273,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3960,7 +4095,7 @@
     "ticketUrl": "https://islandetickets.com/event/SAVANNA"
   },
   {
-    "id": 265,
+    "id": 274,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3975,7 +4110,7 @@
     "ticketUrl": "https://islandetickets.com/event/PureWhite2027"
   },
   {
-    "id": 266,
+    "id": 275,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -3990,7 +4125,7 @@
     "ticketUrl": "https://islandetickets.com/event/BOYCOTT2027"
   },
   {
-    "id": 267,
+    "id": 276,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -4005,7 +4140,22 @@
     "ticketUrl": "https://islandetickets.com/event/fofcoldworld"
   },
   {
-    "id": 268,
+    "id": 277,
+    "y": 2027,
+    "m": 1,
+    "d": 4,
+    "name": "Shangri-La State of Mind 2027",
+    "promoter": "Shangri-La Committee",
+    "venue": "Queen's Hall Gardens",
+    "time": "5:00pm - 12:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/shangri-la-281107-G38oCTVPRA.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Shangri-La2027"
+  },
+  {
+    "id": 278,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -4020,7 +4170,7 @@
     "ticketUrl": "https://islandetickets.com/event/socaloveboat2027"
   },
   {
-    "id": 269,
+    "id": 279,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -4035,7 +4185,7 @@
     "ticketUrl": "https://islandetickets.com/event/Caribbean-and-Foreigners-Fete-2027"
   },
   {
-    "id": 270,
+    "id": 280,
     "y": 2027,
     "m": 1,
     "d": 4,
@@ -4050,7 +4200,22 @@
     "ticketUrl": "https://islandetickets.com/event/TRIBE-Ignite-Olympia"
   },
   {
-    "id": 271,
+    "id": 281,
+    "y": 2027,
+    "m": 1,
+    "d": 4,
+    "name": "SS Wassy Allstar Boatride TT",
+    "promoter": "Team Soca",
+    "venue": "Harbour Master",
+    "time": "9:00pm - 2:00am",
+    "cat": "boat",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/ss-wassy-allstar-boatride-tt-281484-UNOT2ifb58.jpg",
+    "ticketUrl": "https://islandetickets.com/event/SSWassy27"
+  },
+  {
+    "id": 282,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4065,7 +4230,7 @@
     "ticketUrl": "https://islandetickets.com/event/Morninmornin"
   },
   {
-    "id": 272,
+    "id": 283,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4080,7 +4245,7 @@
     "ticketUrl": "https://islandetickets.com/event/Freebirdfete27"
   },
   {
-    "id": 273,
+    "id": 284,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4095,7 +4260,7 @@
     "ticketUrl": "https://islandetickets.com/event/SOLE27"
   },
   {
-    "id": 274,
+    "id": 285,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4110,7 +4275,7 @@
     "ticketUrl": "https://islandetickets.com/event/BCBR2027"
   },
   {
-    "id": 275,
+    "id": 286,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4125,7 +4290,7 @@
     "ticketUrl": "https://islandetickets.com/event/cruizincooler27"
   },
   {
-    "id": 276,
+    "id": 287,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4140,7 +4305,7 @@
     "ticketUrl": "https://islandetickets.com/event/AmnesiaCruise"
   },
   {
-    "id": 277,
+    "id": 288,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4155,7 +4320,7 @@
     "ticketUrl": "https://islandetickets.com/event/froliccarnivalfete27"
   },
   {
-    "id": 278,
+    "id": 289,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4170,7 +4335,7 @@
     "ticketUrl": "https://islandetickets.com/event/DJabBoat"
   },
   {
-    "id": 279,
+    "id": 290,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4185,7 +4350,7 @@
     "ticketUrl": "https://islandetickets.com/event/DJ2Saint"
   },
   {
-    "id": 280,
+    "id": 291,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4200,7 +4365,7 @@
     "ticketUrl": "https://islandetickets.com/event/Hard-Fete-Fete-Harder"
   },
   {
-    "id": 281,
+    "id": 292,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4215,7 +4380,7 @@
     "ticketUrl": "https://islandetickets.com/event/BRC-2027"
   },
   {
-    "id": 282,
+    "id": 293,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4230,7 +4395,7 @@
     "ticketUrl": "https://islandetickets.com/event/napsparadise2027"
   },
   {
-    "id": 283,
+    "id": 294,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4245,7 +4410,7 @@
     "ticketUrl": "https://islandetickets.com/event/Soca-Cruise280380"
   },
   {
-    "id": 284,
+    "id": 295,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4260,7 +4425,7 @@
     "ticketUrl": "https://islandetickets.com/event/CODEWEEKENDCR"
   },
   {
-    "id": 285,
+    "id": 296,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4275,7 +4440,7 @@
     "ticketUrl": "https://islandetickets.com/event/CODEWEEKEND-DC"
   },
   {
-    "id": 286,
+    "id": 297,
     "y": 2027,
     "m": 1,
     "d": 5,
@@ -4290,7 +4455,7 @@
     "ticketUrl": "https://islandetickets.com/event/FTGANDFRIENDS"
   },
   {
-    "id": 287,
+    "id": 298,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4305,7 +4470,7 @@
     "ticketUrl": "https://islandetickets.com/event/sdroad2027"
   },
   {
-    "id": 288,
+    "id": 299,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4320,7 +4485,7 @@
     "ticketUrl": "https://islandetickets.com/event/STRUT-TRINIDAD-CARNIVAL-COOLER-CRUISE-27"
   },
   {
-    "id": 289,
+    "id": 300,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4335,7 +4500,7 @@
     "ticketUrl": "https://islandetickets.com/event/SKIN2SKINTT"
   },
   {
-    "id": 290,
+    "id": 301,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4350,7 +4515,7 @@
     "ticketUrl": "https://islandetickets.com/event/SocaBrainwash"
   },
   {
-    "id": 291,
+    "id": 302,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4365,7 +4530,7 @@
     "ticketUrl": "https://islandetickets.com/event/pinknic2027"
   },
   {
-    "id": 292,
+    "id": 303,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4380,7 +4545,7 @@
     "ticketUrl": "https://islandetickets.com/event/PRIVE-WEJAMMIN"
   },
   {
-    "id": 293,
+    "id": 304,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4395,7 +4560,7 @@
     "ticketUrl": "https://islandetickets.com/event/FETE-BY-D-SEA-2027"
   },
   {
-    "id": 294,
+    "id": 305,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4410,7 +4575,7 @@
     "ticketUrl": "https://islandetickets.com/event/ShadesofBlue3"
   },
   {
-    "id": 295,
+    "id": 306,
     "y": 2027,
     "m": 1,
     "d": 6,
@@ -4425,7 +4590,7 @@
     "ticketUrl": "https://islandetickets.com/event/largefinals2027"
   },
   {
-    "id": 296,
+    "id": 307,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4440,7 +4605,7 @@
     "ticketUrl": "https://islandetickets.com/event/MiamiBeachBlue"
   },
   {
-    "id": 297,
+    "id": 308,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4455,7 +4620,22 @@
     "ticketUrl": "https://islandetickets.com/event/midnightmasjouvert"
   },
   {
-    "id": 298,
+    "id": 309,
+    "y": 2027,
+    "m": 1,
+    "d": 7,
+    "name": "POWDA",
+    "promoter": "TRIBE, NOVA, Private Ryan",
+    "venue": "Port of Spain",
+    "time": "3:00am - 9:00am",
+    "cat": "other",
+    "price": "See ticket link",
+    "desc": "",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/powda-281490-4buZ9VDfrb.jpg",
+    "ticketUrl": "https://islandetickets.com/event/Powda"
+  },
+  {
+    "id": 310,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4470,7 +4650,7 @@
     "ticketUrl": "https://islandetickets.com/event/Island-Rise-2026"
   },
   {
-    "id": 299,
+    "id": 311,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4485,7 +4665,7 @@
     "ticketUrl": "https://islandetickets.com/event/valevibebreakfast2027"
   },
   {
-    "id": 300,
+    "id": 312,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4500,7 +4680,7 @@
     "ticketUrl": "https://islandetickets.com/event/nbctt3"
   },
   {
-    "id": 301,
+    "id": 313,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4515,7 +4695,7 @@
     "ticketUrl": "https://islandetickets.com/event/Shades2027"
   },
   {
-    "id": 302,
+    "id": 314,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4530,7 +4710,7 @@
     "ticketUrl": "https://islandetickets.com/event/SocaOmelette2027"
   },
   {
-    "id": 303,
+    "id": 315,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4545,7 +4725,7 @@
     "ticketUrl": "https://islandetickets.com/event/TROPICHotSunRum"
   },
   {
-    "id": 304,
+    "id": 316,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4560,7 +4740,7 @@
     "ticketUrl": "https://islandetickets.com/event/botanica27"
   },
   {
-    "id": 305,
+    "id": 317,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4575,7 +4755,7 @@
     "ticketUrl": "https://islandetickets.com/event/mcboat2027"
   },
   {
-    "id": 306,
+    "id": 318,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4590,7 +4770,7 @@
     "ticketUrl": "https://islandetickets.com/event/socarefuelcoolerparty2027"
   },
   {
-    "id": 307,
+    "id": 319,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4605,7 +4785,7 @@
     "ticketUrl": "https://islandetickets.com/event/socabrunch27"
   },
   {
-    "id": 308,
+    "id": 320,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4620,7 +4800,7 @@
     "ticketUrl": "https://islandetickets.com/event/HOBA"
   },
   {
-    "id": 309,
+    "id": 321,
     "y": 2027,
     "m": 1,
     "d": 7,
@@ -4635,7 +4815,7 @@
     "ticketUrl": "https://islandetickets.com/event/Soleil-2027"
   },
   {
-    "id": 310,
+    "id": 322,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4650,7 +4830,7 @@
     "ticketUrl": "https://islandetickets.com/event/GRRL-NATION"
   },
   {
-    "id": 311,
+    "id": 323,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4665,7 +4845,7 @@
     "ticketUrl": "https://islandetickets.com/event/JABB-TRINIDAD-2027"
   },
   {
-    "id": 312,
+    "id": 324,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4680,7 +4860,7 @@
     "ticketUrl": "https://islandetickets.com/event/DiabloRouge"
   },
   {
-    "id": 313,
+    "id": 325,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4695,7 +4875,7 @@
     "ticketUrl": "https://islandetickets.com/event/wildstripes27"
   },
   {
-    "id": 314,
+    "id": 326,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4710,7 +4890,7 @@
     "ticketUrl": "https://islandetickets.com/event/Reblez"
   },
   {
-    "id": 315,
+    "id": 327,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4725,7 +4905,7 @@
     "ticketUrl": "https://islandetickets.com/event/RODKingdom"
   },
   {
-    "id": 316,
+    "id": 328,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4740,7 +4920,7 @@
     "ticketUrl": "https://islandetickets.com/event/JabJouverTT2027"
   },
   {
-    "id": 317,
+    "id": 329,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4755,7 +4935,7 @@
     "ticketUrl": "https://islandetickets.com/event/NVus"
   },
   {
-    "id": 318,
+    "id": 330,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4770,7 +4950,7 @@
     "ticketUrl": "https://islandetickets.com/event/RebelJouvert2027"
   },
   {
-    "id": 319,
+    "id": 331,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4785,7 +4965,7 @@
     "ticketUrl": "https://islandetickets.com/event/lime-jouvert-2027"
   },
   {
-    "id": 320,
+    "id": 332,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4800,7 +4980,7 @@
     "ticketUrl": "https://islandetickets.com/event/JungleFeverPINKYandTHEPAINT"
   },
   {
-    "id": 321,
+    "id": 333,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4815,7 +4995,7 @@
     "ticketUrl": "https://islandetickets.com/event/CandylandRioFestival"
   },
   {
-    "id": 322,
+    "id": 334,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4830,7 +5010,7 @@
     "ticketUrl": "https://islandetickets.com/event/JJ2027"
   },
   {
-    "id": 323,
+    "id": 335,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4845,7 +5025,7 @@
     "ticketUrl": "https://islandetickets.com/event/FlareCarnivalTT"
   },
   {
-    "id": 324,
+    "id": 336,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4860,7 +5040,7 @@
     "ticketUrl": "https://islandetickets.com/event/Infinitymas_Band"
   },
   {
-    "id": 325,
+    "id": 337,
     "y": 2027,
     "m": 1,
     "d": 8,
@@ -4875,7 +5055,7 @@
     "ticketUrl": "https://islandetickets.com/event/BlowManoBlowToBirdieWithLove2027"
   },
   {
-    "id": 326,
+    "id": 338,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4890,7 +5070,7 @@
     "ticketUrl": "https://islandetickets.com/event/CURVEZTRINIDAD"
   },
   {
-    "id": 327,
+    "id": 339,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4905,7 +5085,7 @@
     "ticketUrl": "https://islandetickets.com/event/yachtscarnivalcooldown27"
   },
   {
-    "id": 328,
+    "id": 340,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4920,7 +5100,7 @@
     "ticketUrl": "https://islandetickets.com/event/Pinkpinett"
   },
   {
-    "id": 329,
+    "id": 341,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4935,7 +5115,7 @@
     "ticketUrl": "https://islandetickets.com/event/Kooldowndubai"
   },
   {
-    "id": 330,
+    "id": 342,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4950,7 +5130,7 @@
     "ticketUrl": "https://islandetickets.com/event/hobeventspreweekendpass"
   },
   {
-    "id": 331,
+    "id": 343,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4965,14 +5145,14 @@
     "ticketUrl": "https://islandetickets.com/event/SuaveHOL3"
   },
   {
-    "id": 332,
+    "id": 344,
     "y": 2027,
     "m": 1,
     "d": 10,
     "name": "I Love R&B Wednesdays",
     "promoter": "THC Promotions & Big Reef",
     "venue": "TBA",
-    "time": "9:00pm - 3:00am",
+    "time": "8:00pm - 2:00am",
     "cat": "other",
     "price": "See ticket link",
     "desc": "",
@@ -4980,7 +5160,7 @@
     "ticketUrl": "https://islandetickets.com/event/ILoveRnBtt"
   },
   {
-    "id": 333,
+    "id": 345,
     "y": 2027,
     "m": 1,
     "d": 10,
@@ -4995,7 +5175,7 @@
     "ticketUrl": "https://islandetickets.com/event/Momentumtt"
   },
   {
-    "id": 334,
+    "id": 346,
     "y": 2027,
     "m": 1,
     "d": 11,
@@ -5010,7 +5190,7 @@
     "ticketUrl": "https://islandetickets.com/event/Untamedsanity5yearsanniversary"
   },
   {
-    "id": 335,
+    "id": 347,
     "y": 2027,
     "m": 1,
     "d": 11,
@@ -5025,7 +5205,7 @@
     "ticketUrl": "https://islandetickets.com/event/championsondecktt"
   },
   {
-    "id": 336,
+    "id": 348,
     "y": 2027,
     "m": 1,
     "d": 11,
@@ -5040,7 +5220,22 @@
     "ticketUrl": "https://islandetickets.com/event/BougiebeachRNBtobago2027"
   },
   {
-    "id": 337,
+    "id": 349,
+    "y": 2027,
+    "m": 1,
+    "d": 12,
+    "name": "Rum Boat - Trinidad",
+    "promoter": "Event Locker Limited",
+    "venue": "Harbour Master",
+    "time": "3:00am - 7:00pm",
+    "cat": "boat",
+    "price": "See ticket link",
+    "desc": "You Favorite Boat Ride From Grenada and Barbados is Coming to Trinidad! Bottomless Signature Cocktails Included Coolers Welcomed !",
+    "img": "https://4f14f3f2b2e5fd1c43c0-19fdc616b209d38d8f477bc6e666e66f.ssl.cf1.rackcdn.com/events/rum-boat-trinidad-281493-gRYK1u8LE3.jpg",
+    "ticketUrl": "https://islandetickets.com/event/RumBoatTrinidad"
+  },
+  {
+    "id": 350,
     "y": 2027,
     "m": 1,
     "d": 12,
@@ -5055,7 +5250,7 @@
     "ticketUrl": "https://islandetickets.com/event/untamedbeach27"
   },
   {
-    "id": 338,
+    "id": 351,
     "y": 2027,
     "m": 1,
     "d": 13,
@@ -5070,7 +5265,7 @@
     "ticketUrl": "https://islandetickets.com/event/ruckus"
   },
   {
-    "id": 339,
+    "id": 352,
     "y": 2027,
     "m": 1,
     "d": 13,
@@ -5085,7 +5280,7 @@
     "ticketUrl": "https://islandetickets.com/event/carnivalbeach2027"
   },
   {
-    "id": 340,
+    "id": 353,
     "y": 2027,
     "m": 1,
     "d": 13,
@@ -5100,7 +5295,7 @@
     "ticketUrl": "https://islandetickets.com/event/2027champs"
   },
   {
-    "id": 341,
+    "id": 354,
     "y": 2027,
     "m": 1,
     "d": 14,
@@ -5115,7 +5310,7 @@
     "ticketUrl": "https://islandetickets.com/event/Loveandcoolers"
   },
   {
-    "id": 342,
+    "id": 355,
     "y": 2027,
     "m": 1,
     "d": 14,
@@ -5130,7 +5325,7 @@
     "ticketUrl": "https://islandetickets.com/event/VBSoireeafterdeMas2027"
   },
   {
-    "id": 343,
+    "id": 356,
     "y": 2027,
     "m": 1,
     "d": 19,
@@ -5145,7 +5340,7 @@
     "ticketUrl": "https://islandetickets.com/event/loveonthewater"
   },
   {
-    "id": 344,
+    "id": 357,
     "y": 2027,
     "m": 1,
     "d": 20,
@@ -5160,7 +5355,7 @@
     "ticketUrl": "https://islandetickets.com/event/galentinesandglow"
   },
   {
-    "id": 345,
+    "id": 358,
     "y": 2027,
     "m": 1,
     "d": 20,
@@ -5175,7 +5370,7 @@
     "ticketUrl": "https://islandetickets.com/event/Chinese-Spring-Festival-Temple-Fair-2027"
   },
   {
-    "id": 346,
+    "id": 359,
     "y": 2027,
     "m": 1,
     "d": 21,
@@ -5190,7 +5385,7 @@
     "ticketUrl": "https://islandetickets.com/event/Mud-Volcano-Hike"
   },
   {
-    "id": 347,
+    "id": 360,
     "y": 2027,
     "m": 1,
     "d": 27,
@@ -5205,7 +5400,7 @@
     "ticketUrl": "https://islandetickets.com/event/residualstheboatride"
   },
   {
-    "id": 348,
+    "id": 361,
     "y": 2027,
     "m": 1,
     "d": 28,
@@ -5220,7 +5415,7 @@
     "ticketUrl": "https://islandetickets.com/event/Manzanilla-Mayaro-Tour"
   },
   {
-    "id": 349,
+    "id": 362,
     "y": 2027,
     "m": 1,
     "d": 28,
@@ -5235,7 +5430,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsislandeticketscomevent281244"
   },
   {
-    "id": 350,
+    "id": 363,
     "y": 2027,
     "m": 2,
     "d": 6,
@@ -5250,7 +5445,7 @@
     "ticketUrl": "https://islandetickets.com/event/panamartb"
   },
   {
-    "id": 351,
+    "id": 364,
     "y": 2027,
     "m": 2,
     "d": 7,
@@ -5265,7 +5460,7 @@
     "ticketUrl": "https://islandetickets.com/event/httpsracerostercomevents2027166274de-roa"
   },
   {
-    "id": 352,
+    "id": 365,
     "y": 2027,
     "m": 2,
     "d": 7,
@@ -5280,7 +5475,7 @@
     "ticketUrl": "https://islandetickets.com/event/FIL2016"
   },
   {
-    "id": 353,
+    "id": 366,
     "y": 2027,
     "m": 2,
     "d": 21,
@@ -5295,7 +5490,7 @@
     "ticketUrl": "https://islandetickets.com/event/TheWEC2027"
   },
   {
-    "id": 354,
+    "id": 367,
     "y": 2027,
     "m": 2,
     "d": 28,
@@ -5310,7 +5505,7 @@
     "ticketUrl": "https://islandetickets.com/event/rtbdubai"
   },
   {
-    "id": 355,
+    "id": 368,
     "y": 2027,
     "m": 4,
     "d": 2,
@@ -5325,11 +5520,11 @@
     "ticketUrl": "https://islandetickets.com/event/louisvillertb"
   },
   {
-    "id": 356,
+    "id": 369,
     "y": 2027,
     "m": 4,
     "d": 8,
-    "name": "MOTHER'S DAY TEA PARTY",
+    "name": "MOTHER'S DAY TEA AN COCKTAIL EVENT",
     "promoter": "TheTeaPartyExperience",
     "venue": "SANTA CRUZ ENVIRON",
     "time": "2:00pm - 8:00pm",
@@ -5340,7 +5535,7 @@
     "ticketUrl": "https://islandetickets.com/event/The-Tea-Party-Experience"
   },
   {
-    "id": 357,
+    "id": 370,
     "y": 2027,
     "m": 4,
     "d": 22,
@@ -5355,7 +5550,7 @@
     "ticketUrl": "https://islandetickets.com/event/BUZZconcepts"
   },
   {
-    "id": 358,
+    "id": 371,
     "y": 2027,
     "m": 4,
     "d": 29,
@@ -5370,7 +5565,7 @@
     "ticketUrl": "https://islandetickets.com/event/rtbpittsburgh2027"
   },
   {
-    "id": 359,
+    "id": 372,
     "y": 2027,
     "m": 4,
     "d": 30,
@@ -5385,7 +5580,7 @@
     "ticketUrl": "https://islandetickets.com/event/POTW3GodValley"
   },
   {
-    "id": 360,
+    "id": 373,
     "y": 2027,
     "m": 4,
     "d": 30,
@@ -5400,7 +5595,7 @@
     "ticketUrl": "https://islandetickets.com/event/Release2027"
   },
   {
-    "id": 361,
+    "id": 374,
     "y": 2027,
     "m": 5,
     "d": 19,
@@ -5415,7 +5610,7 @@
     "ticketUrl": "https://islandetickets.com/event/ON-2027"
   },
   {
-    "id": 362,
+    "id": 375,
     "y": 2027,
     "m": 5,
     "d": 19,
@@ -5430,7 +5625,7 @@
     "ticketUrl": "https://islandetickets.com/event/rtbchicago"
   },
   {
-    "id": 363,
+    "id": 376,
     "y": 2027,
     "m": 5,
     "d": 19,
@@ -5445,7 +5640,7 @@
     "ticketUrl": "https://islandetickets.com/event/rtbmn"
   },
   {
-    "id": 364,
+    "id": 377,
     "y": 2027,
     "m": 5,
     "d": 26,
@@ -5460,7 +5655,7 @@
     "ticketUrl": "https://islandetickets.com/event/WICKEDINWHITE"
   },
   {
-    "id": 365,
+    "id": 378,
     "y": 2027,
     "m": 6,
     "d": 1,
@@ -5475,7 +5670,7 @@
     "ticketUrl": "https://islandetickets.com/event/nolaessence2027"
   },
   {
-    "id": 366,
+    "id": 379,
     "y": 2027,
     "m": 7,
     "d": 7,
@@ -5490,7 +5685,7 @@
     "ticketUrl": "https://islandetickets.com/event/reddressrun"
   },
   {
-    "id": 367,
+    "id": 380,
     "y": 2027,
     "m": 9,
     "d": 30,
@@ -5505,7 +5700,7 @@
     "ticketUrl": "https://islandetickets.com/event/thebornexlipse3"
   },
   {
-    "id": 368,
+    "id": 381,
     "y": 2027,
     "m": 10,
     "d": 7,
